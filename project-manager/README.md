@@ -17,9 +17,9 @@ Github/
 └── sql/               # this repo
 ```
 
-## 1. Start the app
+## 1. Start the Project Manager app
 
-From the `project-manager` app repo:
+From the [project-manager](https://github.com/mchlwall/project-manager) app repo:
 
 ```bash
 docker compose up --build -d --wait
@@ -42,7 +42,7 @@ Due dates are set relative to the day you run the script, so some tasks are alwa
 
 ## 3. Query the data
 
-The database file is `project-manager/data/project-manager.db` in the app repo. From this repo's root:
+The database file is `project-manager/data/project-manager.db` in the app repo. From either repo's root:
 
 ```bash
 sqlite3 -readonly -header -column ../project-manager/data/project-manager.db
